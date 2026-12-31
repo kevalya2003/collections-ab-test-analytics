@@ -1,0 +1,109 @@
+{
+  "split": {
+    "train_cycles": [
+      2,
+      3,
+      4
+    ],
+    "test_cycles": [
+      5,
+      6
+    ],
+    "train_rows": 8654,
+    "test_rows": 5973,
+    "train_positive_rate": 0.5779986133579847,
+    "test_positive_rate": 0.5923321613929349
+  },
+  "n_features_raw": 22,
+  "features": [
+    "loan_amount_inr",
+    "emi_amount_inr",
+    "monthly_income_inr",
+    "emi_to_income_ratio",
+    "credit_score",
+    "tenure_months",
+    "months_on_book",
+    "start_dpd_days",
+    "overdue_amount_inr",
+    "overdue_to_income_ratio",
+    "prev_end_dpd_days",
+    "prev_payment_ratio",
+    "prev_cured_flag",
+    "prev_bounced_flag",
+    "prior_delinquent_cycles",
+    "prev_contacted",
+    "prev_ptp",
+    "product_type",
+    "employment_type",
+    "city_tier",
+    "ticket_band",
+    "start_dpd_bucket"
+  ],
+  "models": {
+    "logistic_regression": {
+      "roc_auc": 0.7143950746544121,
+      "pr_auc": 0.7616877823742645,
+      "brier_score": 0.20896519607054087,
+      "log_loss": 0.6063172708570757,
+      "precision_at_20pct": 0.80836820083682,
+      "recall_at_20pct": 0.27303561334087056,
+      "precision_at_30pct": 0.7946428571428571,
+      "recall_at_30pct": 0.4024872809496891
+    },
+    "hist_gradient_boosting": {
+      "roc_auc": 0.6997996524678383,
+      "pr_auc": 0.7420003706798783,
+      "brier_score": 0.21267825229125806,
+      "log_loss": 0.615665546766044,
+      "precision_at_20pct": 0.7882845188284519,
+      "recall_at_20pct": 0.2662521198417185,
+      "precision_at_30pct": 0.765625,
+      "recall_at_30pct": 0.38778971170152626
+    }
+  },
+  "winner": "logistic_regression",
+  "top_logreg_coefficients": [
+    {
+      "feature": "credit_score",
+      "coef": 0.41211514393589876
+    },
+    {
+      "feature": "start_dpd_bucket_1-30",
+      "coef": 0.2285189185529093
+    },
+    {
+      "feature": "overdue_to_income_ratio",
+      "coef": -0.20169103512245468
+    },
+    {
+      "feature": "employment_type_Salaried",
+      "coef": 0.19809541297040392
+    },
+    {
+      "feature": "prior_delinquent_cycles",
+      "coef": -0.19187411046260885
+    },
+    {
+      "feature": "start_dpd_bucket_31-60",
+      "coef": -0.14828005069112216
+    },
+    {
+      "feature": "monthly_income_inr",
+      "coef": -0.14826299522149625
+    },
+    {
+      "feature": "employment_type_Self-Employed",
+      "coef": -0.11785654510861834
+    },
+    {
+      "feature": "overdue_amount_inr",
+      "coef": 0.11776710654602372
+    },
+    {
+      "feature": "product_type_Consumer Durable",
+      "coef": 0.11076981562449272
+    }
+  ],
+  "top_20pct_capture_rate": 0.27275296777840585,
+  "top_30pct_capture_rate": 0.4022046353872244
+}

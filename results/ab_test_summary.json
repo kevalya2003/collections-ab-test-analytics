@@ -1,0 +1,232 @@
+{
+  "srm": {
+    "n_control": 2209,
+    "n_treatment": 2266,
+    "total": 4475,
+    "share_treatment": 0.5063687150837989,
+    "chi2_stat": 0.7260335195530726,
+    "p_value": 0.3941719083880171,
+    "srm_passed": true
+  },
+  "balance": {
+    "numeric": [
+      {
+        "feature": "credit_score",
+        "mean_control": 705.2684472612042,
+        "mean_treatment": 705.5807590467784,
+        "smd": 0.005877310468428922,
+        "p_value": 0.84418267330937,
+        "balanced": true
+      },
+      {
+        "feature": "overdue_amount_inr",
+        "mean_control": 6771.507016749661,
+        "mean_treatment": 6567.719770520742,
+        "smd": -0.03344886919552666,
+        "p_value": 0.263304807310956,
+        "balanced": true
+      },
+      {
+        "feature": "emi_to_income_ratio",
+        "mean_control": 0.21937759167043913,
+        "mean_treatment": 0.21924342453662843,
+        "smd": -0.0017665966822280198,
+        "p_value": 0.9528843640397142,
+        "balanced": true
+      },
+      {
+        "feature": "months_on_book",
+        "mean_control": 16.68673607967406,
+        "mean_treatment": 17.11253309796999,
+        "smd": 0.0634868023435623,
+        "p_value": 0.0337930967303583,
+        "balanced": false
+      }
+    ],
+    "categorical": [
+      {
+        "feature": "ticket_band",
+        "chi2_stat": 2.751246486308019,
+        "dof": 2,
+        "p_value": 0.25268206435289736,
+        "balanced": true
+      },
+      {
+        "feature": "employment_type",
+        "chi2_stat": 5.743713170544437,
+        "dof": 1,
+        "p_value": 0.0165477737799704,
+        "balanced": false
+      },
+      {
+        "feature": "product_type",
+        "chi2_stat": 1.4217041269723358,
+        "dof": 2,
+        "p_value": 0.49122546381128307,
+        "balanced": true
+      },
+      {
+        "feature": "city_tier",
+        "chi2_stat": 0.5906487988622444,
+        "dof": 2,
+        "p_value": 0.7442901010136345,
+        "balanced": true
+      }
+    ]
+  },
+  "binary_metrics": {
+    "cure_rate": {
+      "n_control": 2209,
+      "n_treatment": 2266,
+      "success_control": 1438,
+      "success_treatment": 1587,
+      "rate_control": 0.6509732910819376,
+      "rate_treatment": 0.7003530450132391,
+      "abs_lift": 0.04937975393130156,
+      "rel_lift": 0.07585526873035128,
+      "ci_95_low": 0.021977585273757913,
+      "ci_95_high": 0.07678192258884521,
+      "z_stat": 3.528796071979872,
+      "p_value_z": 0.0004174546860868933,
+      "p_value_chi2": 0.0004174546860868715,
+      "significant_0_05": true
+    },
+    "contactability_rate": {
+      "n_control": 2209,
+      "n_treatment": 2266,
+      "success_control": 1662,
+      "success_treatment": 1794,
+      "rate_control": 0.7523766410140335,
+      "rate_treatment": 0.7917034421888791,
+      "abs_lift": 0.03932680117484566,
+      "rel_lift": 0.05227009855308909,
+      "ci_95_low": 0.014759533787623024,
+      "ci_95_high": 0.06389406856206829,
+      "z_stat": 3.136454517719086,
+      "p_value_z": 0.0017100395836855409,
+      "p_value_chi2": 0.0017100395836855934,
+      "significant_0_05": true
+    },
+    "rpc_given_contact": {
+      "n_control": 1662,
+      "n_treatment": 1794,
+      "success_control": 1281,
+      "success_treatment": 1386,
+      "rate_control": 0.7707581227436823,
+      "rate_treatment": 0.7725752508361204,
+      "abs_lift": 0.0018171280924381694,
+      "rel_lift": 0.002357585393936173,
+      "ci_95_low": -0.026193958910520117,
+      "ci_95_high": 0.029828215095396456,
+      "z_stat": 0.12715959296347262,
+      "p_value_z": 0.8988140858464355,
+      "p_value_chi2": 0.898814085846442,
+      "significant_0_05": false
+    },
+    "ptp_given_rpc": {
+      "n_control": 1281,
+      "n_treatment": 1386,
+      "success_control": 925,
+      "success_treatment": 1033,
+      "rate_control": 0.7220921155347385,
+      "rate_treatment": 0.7453102453102453,
+      "abs_lift": 0.023218129775506746,
+      "rel_lift": 0.032153972153972046,
+      "ci_95_low": -0.010366090529996375,
+      "ci_95_high": 0.05680235008100987,
+      "z_stat": 1.3560180199197975,
+      "p_value_z": 0.17509343466535676,
+      "p_value_chi2": 0.17509343466535104,
+      "significant_0_05": false
+    },
+    "kept_ptp_rate": {
+      "n_control": 925,
+      "n_treatment": 1033,
+      "success_control": 731,
+      "success_treatment": 855,
+      "rate_control": 0.7902702702702703,
+      "rate_treatment": 0.8276863504356244,
+      "abs_lift": 0.03741608016535414,
+      "rel_lift": 0.04734592907380653,
+      "ci_95_low": 0.0025063044702370585,
+      "ci_95_high": 0.07232585586047122,
+      "z_stat": 2.106990593923071,
+      "p_value_z": 0.03511839491193913,
+      "p_value_chi2": 0.03511839491193945,
+      "significant_0_05": true
+    }
+  },
+  "continuous_metrics": {
+    "amount_paid_per_loan_inr": {
+      "mean_control": 4466.899746491625,
+      "mean_treatment": 4363.324541041483,
+      "median_control": 3067.0,
+      "median_treatment": 3244.5,
+      "abs_diff": -103.57520545014177,
+      "rel_lift": -0.023187268872889168,
+      "bootstrap_ci_95_low": -415.6257877901207,
+      "bootstrap_ci_95_high": 224.69718122374854,
+      "welch_t_stat": -0.6202198656370744,
+      "welch_p_value": 0.5351449564575191,
+      "mann_whitney_u": 2551629.0,
+      "mann_whitney_p_value": 0.253792373362967,
+      "significant_0_05": false
+    },
+    "cost_per_loan_inr": {
+      "mean_control": 40.48669081032141,
+      "mean_treatment": 14.585560458958517,
+      "median_control": 41.07,
+      "median_treatment": 10.33,
+      "abs_diff": -25.901130351362895,
+      "rel_lift": -0.6397443167856987,
+      "bootstrap_ci_95_low": -26.38927751591519,
+      "bootstrap_ci_95_high": -25.378442321181062,
+      "welch_t_stat": -98.47880310772389,
+      "welch_p_value": 0.0,
+      "mann_whitney_u": 334192.5,
+      "mann_whitney_p_value": 0.0,
+      "significant_0_05": true
+    },
+    "net_recovery_per_loan_inr": {
+      "mean_control": 4426.413055681304,
+      "mean_treatment": 4348.738980582525,
+      "median_control": 3027.77,
+      "median_treatment": 3235.05,
+      "abs_diff": -77.67407509877921,
+      "rel_lift": -0.01754785966011113,
+      "bootstrap_ci_95_low": -401.2946225034432,
+      "bootstrap_ci_95_high": 256.2993090714106,
+      "welch_t_stat": -0.4651462065749034,
+      "welch_p_value": 0.6418496294239038,
+      "mann_whitney_u": 2722479.0,
+      "mann_whitney_p_value": 3.694375499004859e-07,
+      "significant_0_05": false
+    }
+  },
+  "power": {
+    "alpha": 0.05,
+    "target_power": 0.8,
+    "mde_absolute": 0.03992854296350041,
+    "mde_relative": 0.06133668387091266,
+    "achieved_power_at_observed_lift": 0.942020793771397
+  },
+  "economics": {
+    "weighted_recovery_rate_control": 0.6596610969231111,
+    "weighted_recovery_rate_treatment": 0.6643591221151514,
+    "weighted_recovery_lift": 0.004698025192040212,
+    "cost_per_cure_control_inr": 62.19408901251739,
+    "cost_per_cure_treatment_inr": 20.82601134215501,
+    "cost_per_cure_reduction_pct": 0.6651448445854156,
+    "escalation_rate_treatment": 0.1624007060900265,
+    "net_recovery_lift_per_100k_all_ai_inr": -7767407.509877921,
+    "cost_savings_per_100k_all_ai_inr": 2590113.0351362894,
+    "hybrid_ai_segments": [
+      "<50k | Salaried",
+      "50k-1.5L | Salaried"
+    ],
+    "hybrid_volume_share": 0.4031284916201117,
+    "hybrid_net_lift_per_loan_inr": 123.21724218373889,
+    "hybrid_net_recovery_lift_per_100k_inr": 12321724.21837389,
+    "hybrid_cost_savings_per_100k_inr": 1114469.019737575
+  }
+}

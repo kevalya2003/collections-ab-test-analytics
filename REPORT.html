@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Collections Portfolio &amp; Voice AI A/B Test — Executive Review</title>
+<style>
+  :root {
+    --navy: #0f172a; --slate: #475569; --border: #e2e8f0; --bg: #f8fafc;
+    --teal: #0d9488; --teal-bg: #f0fdfa; --coral: #dc2626; --coral-bg: #fef2f2;
+    --blue: #2563eb;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    margin: 0; background: var(--bg); color: var(--navy); line-height: 1.5;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 32px 24px 64px; }
+  .hero {
+    background: var(--navy); color: #fff; padding: 28px 32px; border-radius: 12px;
+    margin-bottom: 24px;
+  }
+  .tag {
+    display: inline-block; font-size: 11px; text-transform: uppercase; letter-spacing: .08em;
+    background: rgba(255,255,255,.14); padding: 4px 10px; border-radius: 99px; margin-bottom: 10px;
+  }
+  h1 { margin: 0 0 8px; font-size: 28px; }
+  .hero p { margin: 0; color: #cbd5e1; max-width: 780px; }
+  .grid {
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 14px; margin-bottom: 24px;
+  }
+  .card {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 16px 18px;
+  }
+  .kpi-label { font-size: 12px; color: var(--slate); text-transform: uppercase; letter-spacing: .04em; }
+  .kpi-val { font-size: 26px; font-weight: 700; margin: 4px 0 2px; }
+  .kpi-sub { font-size: 12.5px; color: var(--slate); }
+  section {
+    background: #fff; border: 1px solid var(--border); border-radius: 10px;
+    padding: 22px 26px; margin-bottom: 20px;
+  }
+  h2 { margin: 0 0 12px; font-size: 19px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 13.5px; margin-top: 10px; }
+  th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+  th { background: #f1f5f9; font-size: 12px; text-transform: uppercase; color: var(--slate); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  .pos { color: var(--teal); font-weight: 600; }
+  .neg { color: var(--coral); font-weight: 600; }
+  .pill { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 11.5px; font-weight: 600; }
+  .pill-ai { background: var(--teal-bg); color: var(--teal); border: 1px solid #99f6e4; }
+  .pill-hu { background: var(--coral-bg); color: var(--coral); border: 1px solid #fecaca; }
+  .callout {
+    background: var(--teal-bg); border-left: 4px solid var(--teal); padding: 14px 16px;
+    border-radius: 6px; margin: 12px 0; font-size: 14px;
+  }
+  img { width: 100%; height: auto; border: 1px solid var(--border); border-radius: 8px; margin-top: 12px; }
+  .foot { font-size: 12px; color: var(--slate); text-align: center; margin-top: 28px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hero">
+    <span class="tag">Synthetic NBFC Dataset · Monthly Collections Review</span>
+    <h1>Voice AI vs. Human Telecaller — Early-Delinquency (1–30 DPD) Experiment</h1>
+    <p>Independent SQL + Python statistical evaluation across 4,475 uniquely randomized loans,
+       portfolio roll-rate diagnostics over 6 monthly cycles (2026-06 to 2026-11), and an out-of-time baseline
+       self-cure propensity model.</p>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <div class="kpi-label">Cure-Rate Lift (Overall)</div>
+      <div class="kpi-val pos">+4.94 pp</div>
+      <div class="kpi-sub">65.10% → 70.04% (p=0.0004)</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">Contactability Lift</div>
+      <div class="kpi-val pos">+3.93 pp</div>
+      <div class="kpi-sub">75.2% → 79.2% (95% CI [+1.5, +6.4])</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">Cost per Cure Reduction</div>
+      <div class="kpi-val pos">66.5%</div>
+      <div class="kpi-sub">₹62.2 → ₹20.8 (incl. 16.2% escalation)</div>
+    </div>
+    <div class="card">
+      <div class="kpi-label">Net Recovery Lift / Loan</div>
+      <div class="kpi-val neg">₹-78</div>
+      <div class="kpi-sub">Median: ₹3,028 → ₹3,235 | 95% boot CI [₹-401, ₹+256]</div>
+    </div>
+  </div>
+
+  <section>
+    <h2>1. Executive Recommendation</h2>
+    <div class="callout">
+      <strong>Recommend a Hybrid Phased Rollout (not 100% blind replacement).</strong>
+      Deploy the multilingual Voice AI agent as first-touch on Phase-1 FDR-validated segments (<strong>2 of 6</strong>
+      ticket × employment segments; 40.3% of early-delinquency volume:
+      &lt;50k | Salaried, 50k-1.5L | Salaried), while keeping human telecallers on large/self-employed cohorts
+      where rupee-weighted variance is high. Projected Phase-1 hybrid impact per 100,000 1–30 DPD accounts:
+      <strong>₹1.23 Cr</strong> net recovery lift
+      (incl. <strong>₹11.1 L</strong> collection cost saved).
+    </div>
+    <ul>
+      <li><strong>Why not 100% rollout?</strong> Overall cure rate rises significantly (+4.94 pp, p=0.0004), yet mean net recovery/loan is flat (₹-78, CI crosses 0) because high-ticket &gt;₹1.5L loans carry larger EMIs and show noisy/negative point estimates — wiping out small-ticket gains in rupee-weighted totals.</li>
+      <li><strong>Validity &amp; balance checks:</strong> SRM check χ²=0.726 (p=0.3942; 2,209 control vs 2,266 treatment), sticky loan-level randomization. 6/8 passed; minor chance imbalance on <code>months_on_book</code> (SMD=+0.063, p=0.034), <code>employment_type</code> (χ² p=0.017) — recommend block-stratified randomization by <code>ticket_band × employment_type</code> in production.</li>
+      <li><strong>Power &amp; sensitivity:</strong> 80% power MDE = 3.99 pp (α=0.05, two-sided); achieved power at observed lift = 94.2%.</li>
+      <li><strong>Decision risks to monitor:</strong> Kept-PTP rate delta (+3.74 pp, p=0.0351), customer complaints/opt-outs, escalation queue capacity (16.2% fallback), and novelty decay over 4–6 weeks post-rollout.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>2. Portfolio Health &amp; DPD Roll-Rate Matrix</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Cycle</th><th class="num">Total Loans</th><th class="num">Delinquent Start</th>
+          <th class="num">Bounce Rate</th><th class="num">Contactability</th>
+          <th class="num">Cure Rate</th><th class="num">Recovery Rate</th><th class="num">Cost / Cure</th>
+        </tr>
+      </thead>
+      <tbody>
+            <tr>
+              <td>2026-06</td>
+              <td class="num">30,000</td>
+              <td class="num">7,928</td>
+              <td class="num">8.44%</td>
+              <td class="num">70.3%</td>
+              <td class="num">56.82%</td>
+              <td class="num">45.88%</td>
+              <td class="num">₹129.7</td>
+            </tr>
+            <tr>
+              <td>2026-07</td>
+              <td class="num">30,000</td>
+              <td class="num">5,285</td>
+              <td class="num">7.95%</td>
+              <td class="num">69.4%</td>
+              <td class="num">42.35%</td>
+              <td class="num">33.53%</td>
+              <td class="num">₹252.1</td>
+            </tr>
+            <tr>
+              <td>2026-08</td>
+              <td class="num">30,000</td>
+              <td class="num">5,011</td>
+              <td class="num">8.37%</td>
+              <td class="num">67.7%</td>
+              <td class="num">36.80%</td>
+              <td class="num">27.42%</td>
+              <td class="num">₹314.7</td>
+            </tr>
+            <tr>
+              <td>2026-09</td>
+              <td class="num">30,000</td>
+              <td class="num">5,259</td>
+              <td class="num">8.80%</td>
+              <td class="num">66.5%</td>
+              <td class="num">35.60%</td>
+              <td class="num">25.58%</td>
+              <td class="num">₹322.4</td>
+            </tr>
+            <tr>
+              <td>2026-10</td>
+              <td class="num">30,000</td>
+              <td class="num">5,564</td>
+              <td class="num">9.07%</td>
+              <td class="num">68.7%</td>
+              <td class="num">35.48%</td>
+              <td class="num">23.20%</td>
+              <td class="num">₹322.8</td>
+            </tr>
+            <tr>
+              <td>2026-11</td>
+              <td class="num">30,000</td>
+              <td class="num">5,806</td>
+              <td class="num">9.03%</td>
+              <td class="num">67.1%</td>
+              <td class="num">33.38%</td>
+              <td class="num">21.73%</td>
+              <td class="num">₹357.1</td>
+            </tr></tbody>
+    </table>
+    <img src="images/portfolio_roll_rates.png" alt="DPD Roll-Rate Matrix and Monthly Trends" />
+  </section>
+
+  <section>
+    <h2>3. A/B Test Funnel &amp; Segment-Level Effects</h2>
+    <p>Variable cost per loan dropped from <strong>₹40.49</strong> (human) to
+       <strong>₹14.59</strong> (Voice AI incl. human escalation fallback).
+       However, treatment effects diverge strongly by ticket size and employment type:</p>
+    <img src="images/ab_test_funnel_ci.png" alt="A/B Test Funnel and Lift Confidence Intervals" />
+    <img src="images/ab_test_segments.png" alt="Segment Effects and Cost per Cure" />
+    <table>
+      <thead>
+        <tr>
+          <th>Ticket × Employment</th><th class="num">Loans</th><th class="num">Ctrl Cure</th>
+          <th class="num">AI Cure</th><th class="num">Lift</th><th class="num">FDR q-value</th>
+          <th class="num">Escalation</th><th class="num">Net Rec Lift/Loan</th><th>Recommended Route</th>
+        </tr>
+      </thead>
+      <tbody>
+            <tr>
+              <td>&lt;50k | Salaried</td>
+              <td class="num">636</td>
+              <td class="num">70.3%</td>
+              <td class="num">80.4%</td>
+              <td class="num pos">+10.09 pp</td>
+              <td class="num">0.0185 (Yes)</td>
+              <td class="num">12.1%</td>
+              <td class="num">₹+346</td>
+              <td><span class="pill pill-ai">Voice AI (Hybrid)</span></td>
+            </tr>
+            <tr>
+              <td>&lt;50k | Self-Employed</td>
+              <td class="num">562</td>
+              <td class="num">67.0%</td>
+              <td class="num">75.1%</td>
+              <td class="num pos">+8.03 pp</td>
+              <td class="num">0.0551 (No)</td>
+              <td class="num">14.0%</td>
+              <td class="num">₹+153</td>
+              <td><span class="pill pill-hu">Human Telecaller</span></td>
+            </tr>
+            <tr>
+              <td>50k-1.5L | Self-Employed</td>
+              <td class="num">984</td>
+              <td class="num">58.5%</td>
+              <td class="num">64.6%</td>
+              <td class="num pos">+6.12 pp</td>
+              <td class="num">0.0689 (No)</td>
+              <td class="num">14.1%</td>
+              <td class="num">₹-96</td>
+              <td><span class="pill pill-hu">Human Telecaller</span></td>
+            </tr>
+            <tr>
+              <td>50k-1.5L | Salaried</td>
+              <td class="num">1,168</td>
+              <td class="num">70.6%</td>
+              <td class="num">76.6%</td>
+              <td class="num pos">+6.00 pp</td>
+              <td class="num">0.0423 (Yes)</td>
+              <td class="num">10.8%</td>
+              <td class="num">₹+284</td>
+              <td><span class="pill pill-ai">Voice AI (Hybrid)</span></td>
+            </tr>
+            <tr>
+              <td>&gt;1.5L | Self-Employed</td>
+              <td class="num">505</td>
+              <td class="num">53.8%</td>
+              <td class="num">54.8%</td>
+              <td class="num pos">+1.01 pp</td>
+              <td class="num">0.8203 (No)</td>
+              <td class="num">29.8%</td>
+              <td class="num">₹+250</td>
+              <td><span class="pill pill-hu">Human Telecaller</span></td>
+            </tr>
+            <tr>
+              <td>&gt;1.5L | Salaried</td>
+              <td class="num">620</td>
+              <td class="num">66.5%</td>
+              <td class="num">63.7%</td>
+              <td class="num neg">-2.73 pp</td>
+              <td class="num">0.5391 (No)</td>
+              <td class="num">26.1%</td>
+              <td class="num">₹-764</td>
+              <td><span class="pill pill-hu">Human Telecaller</span></td>
+            </tr></tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2>4. Bonus: Out-of-Time Baseline Self-Cure Model</h2>
+    <p>Trained strictly on point-in-time SQL features (<code>sql/05_ml_features.sql</code>) over cycles
+       [2, 3, 4] (8,654 rows, 57.8% cure) and evaluated on
+       unseen future cycles [5, 6] (5,973 rows, 59.2% cure).
+       All in-cycle interaction and payment outcome columns are excluded and guarded by automated tests.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Model</th><th class="num">ROC-AUC</th><th class="num">PR-AUC</th>
+          <th class="num">Brier Score</th><th class="num">Precision@20%</th>
+          <th class="num">Precision@30%</th><th class="num">Recall@30%</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Logistic Regression (baseline)</td>
+          <td class="num">0.7144</td><td class="num">0.7617</td>
+          <td class="num">0.2090</td><td class="num">80.8%</td>
+          <td class="num">79.5%</td><td class="num">40.2%</td>
+        </tr>
+        <tr>
+          <td>HistGradientBoostingClassifier</td>
+          <td class="num">0.6998</td><td class="num">0.7420</td>
+          <td class="num">0.2127</td><td class="num">78.8%</td>
+          <td class="num">76.6%</td><td class="num">38.8%</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Selected model by PR-AUC: <strong>Logistic Regression</strong>. Calling the top <strong>30%</strong> scored accounts captures
+       <strong>40.2%</strong> of all cures in the held-out cycles.</p>
+    <img src="images/self_cure_model_eval.png" alt="Self-Cure Model Evaluation" />
+  </section>
+
+  <div class="foot">
+    Generated automatically from verified SQLite &amp; Python outputs · All data is synthetic (seed=42) · Kevalya Gupta
+  </div>
+</div>
+</body>
+</html>

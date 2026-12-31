@@ -1,0 +1,5 @@
+channel,accounts,contactability_rate,rpc_given_contact,ptp_given_rpc,kept_ptp_rate,cure_rate,recovery_rate,avg_cost_per_account_inr,cost_per_cure_inr
+human_telecaller,15497,0.733368,0.773251,0.70858,0.748515,0.58721,0.551708,40.69,69.3
+field_visit,14095,0.613054,0.830459,0.557971,0.223027,0.12359,0.154111,212.03,1715.6
+sms_whatsapp,2960,0.682095,0.776127,0.722399,0.80477,0.648311,0.651666,2.99,4.6
+voice_ai,2301,0.79183,0.771679,0.743954,0.827916,0.699696,0.666265,14.6,20.87
